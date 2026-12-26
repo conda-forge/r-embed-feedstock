@@ -3,7 +3,7 @@
 
 package:
   name: r-embed
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 16329a58e6235863d98a8d02a0a75c49cf4fceb16944d0c6844b7c95b2a5cb62
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
